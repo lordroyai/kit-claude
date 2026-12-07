@@ -62,6 +62,7 @@ Dis en 1 ligne : « Tu crées du contenu : je règle tes skills contenu sur ta v
 - Plus tard : « Quand tu veux, écris : ma marque. »
 
 ### 6 bis. La clé ElevenLabs (si « Créer du contenu » est coché)
+**Mode gratuit (fork lordroyai)** : saute cette étape. Dis en 1 ligne : « Tes sous-titres se font avec Whisper, gratuit, sur ton ordinateur. » Ne la fais que si la personne demande elle-même ElevenLabs.
 ElevenLabs = le site qui écrit tes sous-titres sans faute. L'offre Starter suffit. Sans clé, le Monteur dépanne avec un outil gratuit moins précis.
 Si `python3 ~/.claude/skills/supermonteur/scripts/cle.py lire >/dev/null && echo oui` répond `oui` : saute cette étape. Sinon, une action à la fois :
 1. « Crée ton compte sur elevenlabs.io et prends l'offre **Starter** (environ 5 € par mois, largement assez pour tes vidéos ; si un jour il en manque, passe à Creator en un clic), puis ouvre ce lien : https://elevenlabs.io/app/developers/api-keys. Clique sur Create API Key, puis copie la clé. Écris "copié" quand c'est fait. » Bouton : Copié · Plus tard.

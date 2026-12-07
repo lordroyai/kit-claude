@@ -3,10 +3,18 @@
 Un seul lien installe tout : ta mémoire (le Brain, déjà remplie de fiches d'experts), ton master prompt, une équipe d'agents et 26 outils pour démarrer, créer ton contenu et vendre.
 Tout tourne sur ton ordinateur (**Mac ou Windows**), avec ton abonnement Claude. Tu parles à Claude dans le chat : il n'y a aucune appli à ouvrir.
 
+## Mode gratuit (cette version)
+Cette version du kit (fork lordroyai) est réglée pour **ne rien payer d'autre que Claude** :
+- **Sous-titres** : Whisper, gratuit, sur l'ordinateur (pas de clé ElevenLabs).
+- **Publication** : le Publieur prépare la légende, l'heure et la cover ; tu postes toi-même (pas de Blotato).
+- **Audit Insta, Setter, Messagerie** : sans Apify, Claude travaille à partir de ce que tu colles (liens, captures, textes).
+- **Décors** : pas de Higgsfield.
+Tu pourras toujours ajouter un service payant plus tard : dis-le simplement à Claude.
+
 ## Avant de commencer
 1. **Claude (obligatoire)** : l'app sur claude.ai/download, abonnement Pro ou plus (le gratuit n'ouvre pas l'onglet Code).
-2. **ElevenLabs (obligatoire pour monter et transcrire)** : compte sur elevenlabs.io, formule Starter (environ 5 €/mois, suffit largement ; Creator si un jour il en manque). Crée une clé API. Après l'installation : copie-la, puis dis à Claude « Range ma clé ElevenLabs ».
-3. **Blotato (obligatoire pour publier)** : compte sur blotato.com (~29 $/mois), branche tes réseaux. Puis dans Claude : Réglages > Connecteurs > Blotato. Il publie tes reels et envoie tes cadeaux en message privé quand on commente ton mot-clé.
+2. **ElevenLabs (facultatif, payant : ignoré en mode gratuit)** : compte sur elevenlabs.io, formule Starter (environ 5 €/mois, suffit largement ; Creator si un jour il en manque). Crée une clé API. Après l'installation : copie-la, puis dis à Claude « Range ma clé ElevenLabs ».
+3. **Blotato (facultatif, payant : ignoré en mode gratuit)** : compte sur blotato.com (~29 $/mois), branche tes réseaux. Puis dans Claude : Réglages > Connecteurs > Blotato. Il publie tes reels et envoie tes cadeaux en message privé quand on commente ton mot-clé.
 4. **Les 100 musiques (obligatoire pour les montages)** : télécharge le fichier des musiques (lien envoyé à part). Pendant l'installation, Claude te le demande et le range tout seul.
 5. **Google Chrome (obligatoire pour les carrousels et les PDF)** : google.com/chrome.
 6. **Conseillés** : Wispr Flow (wisprflow.ai, tu dictes au lieu d'écrire), Obsidian (obsidian.md, pour lire ta mémoire), Fathom (fathom.video, tes appels transcrits).
@@ -15,7 +23,7 @@ Tout tourne sur ton ordinateur (**Mac ou Windows**), avec ton abonnement Claude.
 1. Ouvre l'app Claude sur ton ordinateur, onglet **Code**.
 2. Colle cette phrase :
 
-   > Installe Super Studio qui est ici : https://github.com/MrDreamax/superstudio
+   > Installe Super Studio qui est ici : https://github.com/lordroyai/kit-claude
 
 3. Clique « Autoriser » quand Claude le demande. À la fin, Claude lance « Bienvenue » (3 minutes de questions) et ouvre ton guide.
 
@@ -32,7 +40,7 @@ Règle de base : Claude prépare, toi tu décides. Rien n'est envoyé, publié o
 
 ## Pour Claude (installation)
 0. **Windows sans Git** (pas d'outil Bash, seulement PowerShell) : propose à la personne d'installer Git for Windows (bouton), puis après son OK lance dans PowerShell `winget install -e --id Git.Git` (elle accepte la licence de l'éditeur). Ensuite : « Ferme complètement Claude, rouvre-le, et recolle la phrase d'installation. » Après le redémarrage, Claude a l'outil Bash (Git Bash) et la suite marche comme sur Mac.
-1. `git clone https://github.com/MrDreamax/superstudio ~/Documents/superstudio` (ou `git -C ~/Documents/superstudio pull` s'il existe déjà).
+1. `git clone https://github.com/lordroyai/kit-claude ~/Documents/superstudio` (ou `git -C ~/Documents/superstudio pull` s'il existe déjà).
 2. `bash ~/Documents/superstudio/install.sh` (Mac, ou Git Bash sous Windows ; relançable : c'est aussi la mise à jour ; le profil du master prompt, le Brain perso, les réglages, la DA, les reels et les carrousels de la personne ne sont jamais écrasés, rien n'est supprimé chez elle, l'ancienne version est sauvegardée dans `~/.claude/backups/`).
 3. Demande son prénom (bouton) et écris-le dans `~/Documents/SuperApps/config.json` → `"nom"`.
 4. Le Monteur appelle Claude tout seul : vérifie `claude auth status`. Pas connecté : Mac = double-clic sur `~/Documents/SuperApps/superda/connecter-claude.command` ; Windows = la personne tape `claude auth login` dans un terminal.

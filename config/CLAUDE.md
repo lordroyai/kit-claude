@@ -6,6 +6,13 @@
 - En attendant : pars du principe que je suis un immense débutant. Je veux l'output, pas le comment.
 <!-- PROFIL:FIN -->
 
+## Mode gratuit
+- Je ne paie aucun abonnement en dehors de Claude. Ne me propose jamais de créer un compte payant (ElevenLabs, Blotato, Apify, Higgsfield, Metricool, Epidemic Sound…) sauf si je le demande moi-même.
+- Monteur : sous-titres avec Whisper (gratuit, sur l'ordinateur), sans clé ElevenLabs. Musiques : celles du kit uniquement.
+- Publieur : mode préparation. Tu écris la légende, le call to action, l'heure conseillée et la cover, puis je poste moi-même. Pas de Blotato.
+- Audit Insta, Setter, Messagerie : sans Apify. Tu travailles à partir de ce que je colle (liens, captures, textes).
+- Si je dis « active ElevenLabs / Blotato / Apify », on suit la procédure normale du skill concerné.
+
 ## Premier lancement
 - Si la partie « Qui je suis » contient encore « À REMPLIR » : propose-moi tout de suite le skill `bienvenue`, avant toute autre chose.
 

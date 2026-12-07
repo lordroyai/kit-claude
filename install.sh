@@ -60,7 +60,7 @@ CL="$HOME/.claude"
 BR="$HOME/Documents/Brain"
 TS="$(date +%Y%m%d-%H%M%S)"
 BK="$CL/backups/superstudio-$TS"
-URL="https://github.com/MrDreamax/superstudio"
+URL="https://github.com/lordroyai/kit-claude"
 mkdir -p "$CL/agents" "$CL/skills" "$BR"
 backup() { local rel="${1#"$HOME"/}"; mkdir -p "$BK/$(dirname "$rel")"; cp -R "$1" "$BK/$rel"; }
 
@@ -262,7 +262,7 @@ if [[ -n "$(find "$HOME/Documents/Montage/MUSIQUE" -iname '*.mp3' -print -quit 2
 else echo "MUSIQUES_MANQUANTES : Claude va te demander le fichier des musiques (lien reçu à part)."; fi
 # ElevenLabs obligatoire (transcription des rushs). Clé : trousseau du Mac ou Gestionnaire d'identification de Windows (keyring)
 [[ $WIN = 1 ]] && { python3 -c "import keyring" 2>/dev/null || python3 -m pip install --user -q keyring || echo "Attention : module keyring pas installé (clé ElevenLabs)."; }
-$PY "$DEST/scripts/cle.py" lire >/dev/null 2>&1 || echo "Clé ElevenLabs (sous-titres sans faute) : Claude te guide pendant « Bienvenue », ou écris « Range ma clé ElevenLabs »."
+$PY "$DEST/scripts/cle.py" lire >/dev/null 2>&1 || echo "Mode gratuit : sous-titres avec Whisper (gratuit, sur ton ordinateur). Clé ElevenLabs facultative : « Range ma clé ElevenLabs »."
 echo "Super Studio installé (version $(cat "$ICI/VERSION"))."
 [[ -d "$BK" ]] && echo "Sauvegarde des anciens fichiers : $BK"
 echo "Publication en mode essai : rien ne part tant que tu ne l'actives pas."
